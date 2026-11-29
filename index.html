@@ -1,130 +1,392 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NABBE Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anton+SC&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  </head>
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Nabeel, developer in progress</title>
+  <meta name="description" content="I'm Mohamed Nabeel (n4bbe), a developer in progress exploring IT systems, software development and automation, and building real projects to see how technology connects, from code to infrastructure.">
+  <link rel="canonical" href="https://nabbe.me/">
+  <meta name="theme-color" content="#f2f4f7">
+  <meta name="color-scheme" content="light">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="n4bbe">
+  <meta property="og:url" content="https://nabbe.me/">
+  <meta property="og:title" content="Mohamed Nabeel, developer in progress">
+  <meta property="og:description" content="Exploring IT systems, software development and automation, and building real projects to see how technology connects, from code to infrastructure.">
+  <meta property="og:image" content="https://nabbe.me/assets/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mohamed Nabeel's portfolio: the name in large type beside a drawing of the stack, from apps down to the network">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wdth,wght@75..125,600..900&family=Mona+Sans:wdth,wght@100,400..700&display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // Start the hero sequence once the display font is in, so nothing reflows mid-animation.
+    (function (d) {
+      var root = d.documentElement;
+      root.className = root.className.replace('no-js', 'js');
+      var started = false;
+      function start() { if (!started) { started = true; root.classList.add('is-ready'); } }
+      if (d.fonts && d.fonts.load) { d.fonts.load('800 100px "Hubot Sans"', 'Mohamed Nabeel').then(start, start); }
+      setTimeout(start, 1500);
+    })(document);
+  </script>
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohamed Nabeel",
+    "alternateName": ["n4bbe", "Nabbe"],
+    "url": "https://nabbe.me/",
+    "image": "https://nabbe.me/assets/images/og.png",
+    "jobTitle": "Developer",
+    "knowsAbout": ["Web development", "TypeScript", "Self-hosting", "Linux", "Docker", "Networking"],
+    "sameAs": [
+      "https://github.com/N4BBE",
+      "https://instagram.com/n4b.be",
+      "https://facebook.com/mohamed.nabeel.779556"
+    ]
+  }
+  </script>
+</head>
 <body>
-    <header class="navbar">
-        <div class="hamburger" id="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">N</span>n4bbe</a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="button button--ink nav-cta" href="#contact">Get in touch</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Developer in progress</p>
+        <h1 class="hero-name">
+          <span class="hero-line">Mohamed <span class="avatar" aria-hidden="true"><img src="assets/images/portrait-900.webp" width="900" height="925" alt="" fetchpriority="high"></span></span>
+          <span class="hero-line">Nabeel</span>
+        </h1>
+        <p class="hero-lede">Exploring IT systems, software development and automation, and building real projects to see how technology connects, from code to infrastructure.</p>
+        <div class="hero-actions">
+          <a class="button button--ink" href="#work">See my work</a>
+          <a class="button button--ghost" href="#contact">Get in touch</a>
         </div>
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#about" class="nav-link">ABOUT</a></li>
-            <li><a href="#skills" class="nav-link">SKILLS</a></li>
-            <!-- <li><a href="#projects" class="nav-link">PROJECTS</a></li> -->
-            <li><a href="#contact" class="nav-link">CONTACT</a></li>
-        </ul>
-    </header>
-
-<!-- About Section -->
-<section class="content" id="about" style="margin-bottom: 40px; border-bottom: 1px solid rgb(186, 26, 66);">
-    <div style="text-align: center;">
-        <h1 class="hero-name">MOHAMED NABEEL</h1>
-    </div>
-
-    <div class="about-container">
-
-        <!-- LEFT TEXT -->
-        <div class="text-left">
-            <h1 class="top-text" style="font-weight: 900;">Developer in Progress</h1>
-            <p class="bottom-text">I’m a developer in progress, constantly learning new skills, creating projects, and improving myself with every step.</p>
-        </div>
-
-        <!-- PROFILE IMAGE -->
-        <div class="profile">
-            <img class="profile-pic" src="assets/images/Profile.PNG" alt="Portrait of Mohamed Nabeel"/>
-        </div>
-
-        <!-- RIGHT ICONS -->
-        <div class="Socials">
-            <a href="https://github.com/N4BBE" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="mailto:mohamedn4beel@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            <a href="https://instagram.com/n4b.be" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://facebook.com/mohamed.nabeel.779556" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-        </div>
-
-    </div>
-</section>
-<section class="sections">
-    <h1>About Me</h1>
-    <div class="about-me-content">
-    <div class="about-me-textleft">
-        <h3>Hello! I'm Mohamed Nabeel </h3>
-        <p style="padding-left: 15px;">A passionate developer dedicated to continuous learning and growth in the tech world. I thrive on creating innovative projects and enhancing my skills with each endeavor. Join me on my journey as I explore new technologies and push the boundaries of what's possible.</p>
-    </div>  
-    <div class="about-me-textright">
-        <h3>My Vision for the Future</h3>
-        <p style="padding-left: 15px;">I’m working toward a future where I can create my own solutions, build my own platforms, and understand the full technology stack. I want to master development, infrastructure, and cybersecurity, and use those skills to create systems that actually help people. My future is about growth, discipline, and turning knowledge into something real.</p>
-    </div>
-    </div>
-</section>
-<!-- skill section -->
-<section id="skills" class="sections">
-    <h1>Skills</h1>
-    <div class="skill-container">
-        <span class="skill-cards"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" /><p class="cname">HTML5</p></span>
-        <span class="skill-cards"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /><p class="cname">CSS3</p></span>
-        <span class="skill-cards"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /><p class="cname">JavaScript</p></span>
-        <span class="skill-cards"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" /><p class="cname">Linux</p></span>
-        <span class="skill-cards"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /><p class="cname">Git</p></span>
-        <span class="skill-cards"><img src="/assets/images/icons/github.png" /><p class="cname">GitHub</p></span>
-    </div>
-    <div class="skill-container"></div>
-</section>
-
- <section class="contact" id="contact">
-  <h2 class="contact-title">Contact Me</h2>
-  <p class="contact-tagline">Reach out to me for questions, or just to say hello!</p>
-
-  <div class="contact-box">
-    <form class="contact-form">
-      <div class="input-group">
-        <input type="text" required>
-        <label>Your Name</label>
       </div>
 
-      <div class="input-group">
-        <input type="email" required>
-        <label>Your Email</label>
-      </div>
-
-      <div class="input-group textarea">
-        <textarea required></textarea>
-        <label>Your Message</label>
-      </div>
-
-      <button type="submit" class="neon-btn">Send Message</button>
-    </form>
-  </div>
-</section>
-<footer class="footer">
-  <div class="footer-container">
-
-    <h3 class="footer-logo">Designed by <span>Mohamed Nabeel</span></h3>
-    <p class="footer-tagline">Developer • Learner • Builder</p>
-
-    <div class="footer-socials">
-      <a href="https://github.com/N4BBE" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="mailto:mohamedn4beel@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
-      <a href="https://instagram.com/n4b.be" target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a href="https://facebook.com/mohamed.nabeel.779556" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <figure class="stack-figure">
+        <figcaption>The stack I work across, from the apps down to the network</figcaption>
+        <ol class="stack">
+          <li class="is-top" style="--n:1">
+            <a href="#work">
+              <svg class="slab" viewBox="0 0 200 116" aria-hidden="true"><path class="slab-left" d="M0 50l100 50v16L0 66z"/><path class="slab-right" d="M100 100l100-50v16l-100 50z"/><path class="slab-top" d="M100 0l100 50-100 50L0 50z"/></svg>
+              <span class="layer"><span class="layer-name">Apps</span><span class="layer-items">Personal Dashboard, Governance portal</span></span>
+            </a>
+          </li>
+          <li style="--n:2">
+            <a href="#toolkit">
+              <svg class="slab" viewBox="0 0 200 116" aria-hidden="true"><path class="slab-left" d="M0 50l100 50v16L0 66z"/><path class="slab-right" d="M100 100l100-50v16l-100 50z"/><path class="slab-top" d="M100 0l100 50-100 50L0 50z"/></svg>
+              <span class="layer"><span class="layer-name">Code</span><span class="layer-items">TypeScript, React, Fastify</span></span>
+            </a>
+          </li>
+          <li style="--n:3">
+            <a href="#toolkit">
+              <svg class="slab" viewBox="0 0 200 116" aria-hidden="true"><path class="slab-left" d="M0 50l100 50v16L0 66z"/><path class="slab-right" d="M100 100l100-50v16l-100 50z"/><path class="slab-top" d="M100 0l100 50-100 50L0 50z"/></svg>
+              <span class="layer"><span class="layer-name">Data</span><span class="layer-items">PostgreSQL, Redis</span></span>
+            </a>
+          </li>
+          <li style="--n:4">
+            <a href="#homelab">
+              <svg class="slab" viewBox="0 0 200 116" aria-hidden="true"><path class="slab-left" d="M0 50l100 50v16L0 66z"/><path class="slab-right" d="M100 100l100-50v16l-100 50z"/><path class="slab-top" d="M100 0l100 50-100 50L0 50z"/></svg>
+              <span class="layer"><span class="layer-name">Containers</span><span class="layer-items">Docker, Caddy, Nginx Proxy Manager</span></span>
+            </a>
+          </li>
+          <li style="--n:5">
+            <a href="#homelab">
+              <svg class="slab" viewBox="0 0 200 116" aria-hidden="true"><path class="slab-left" d="M0 50l100 50v16L0 66z"/><path class="slab-right" d="M100 100l100-50v16l-100 50z"/><path class="slab-top" d="M100 0l100 50-100 50L0 50z"/></svg>
+              <span class="layer"><span class="layer-name">Servers and network</span><span class="layer-items">Proxmox, Linux, WireGuard, Cloudflare Tunnel</span></span>
+            </a>
+          </li>
+        </ol>
+      </figure>
     </div>
+  </header>
 
-    <p class="footer-copy">© 2025 All rights reserved.</p>
-  </div>
-</footer>
+  <main id="main">
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="work-title">Work</h2>
+          <p>Apps I've built end to end, and the homelab where I learn the infrastructure side.</p>
+        </header>
 
-    <script src="script.js"></script>
+        <article class="project">
+          <div class="project-text">
+            <h3>Personal Dashboard</h3>
+            <ul class="meta">
+              <li>2026</li>
+              <li>Version 1.1</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4.5 7V5a3.5 3.5 0 1 1 7 0v2h.5A1.5 1.5 0 0 1 13.5 8.5v5A1.5 1.5 0 0 1 12 15H4a1.5 1.5 0 0 1-1.5-1.5v-5A1.5 1.5 0 0 1 4 7zm1.5 0h4V5a2 2 0 1 0-4 0z"/></svg>Private repository</li>
+            </ul>
+            <p class="lede">A self-hosted portal for running day-to-day life in one place: money, plans, the things I own and the paperwork around them. A household can share one instance, and each person's data stays private, enforced by the database itself.</p>
+            <ul class="points">
+              <li>Turns bank messages, transfer slips and receipts into transactions.</li>
+              <li>Tracks budgets, loans, savings goals, investments, crypto and net worth.</li>
+              <li>Exports reports as PDF, Excel or CSV, including ones you build yourself.</li>
+              <li>Keeps the money maths in a pure, fully tested engine with a 95% coverage gate.</li>
+            </ul>
+            <ul class="tags" aria-label="Built with">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Tailwind CSS</li>
+              <li>Fastify</li>
+              <li>Drizzle</li>
+              <li>PostgreSQL</li>
+              <li>Docker</li>
+              <li>Caddy</li>
+              <li>Playwright</li>
+            </ul>
+          </div>
+
+          <figure class="project-media" data-gallery>
+            <div class="frame frame--shot">
+              <img class="is-active" data-shot="home" src="assets/images/dash-home-1280.webp" srcset="assets/images/dash-home-720.webp 720w, assets/images/dash-home-1280.webp 1280w" sizes="(min-width: 64rem) 52vw, 92vw" width="1280" height="800" loading="lazy" alt="The Today page: money this period, the budgets to watch, and net worth">
+              <img data-shot="money" src="assets/images/dash-money-1280.webp" srcset="assets/images/dash-money-720.webp 720w, assets/images/dash-money-1280.webp 1280w" sizes="(min-width: 64rem) 52vw, 92vw" width="1280" height="800" loading="lazy" alt="The Money overview: income, spending and savings for the period, and where the money went" aria-hidden="true">
+              <img data-shot="investments" src="assets/images/dash-investments-1280.webp" srcset="assets/images/dash-investments-720.webp 720w, assets/images/dash-investments-1280.webp 1280w" sizes="(min-width: 64rem) 52vw, 92vw" width="1280" height="800" loading="lazy" alt="The Investments page: holdings, what they cost, what they are worth, and the return" aria-hidden="true">
+            </div>
+            <figcaption>
+              <div class="switch" role="group" aria-label="Screen to show">
+                <button type="button" data-show="home" aria-pressed="true">Today</button>
+                <button type="button" data-show="money" aria-pressed="false">Money</button>
+                <button type="button" data-show="investments" aria-pressed="false">Investments</button>
+              </div>
+              <p>Screens from the demo, with made-up data.</p>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="project project--flip">
+          <div class="project-text">
+            <h3>Governance portal</h3>
+            <ul class="meta">
+              <li>2026</li>
+              <li>Version 0.6</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4.5 7V5a3.5 3.5 0 1 1 7 0v2h.5A1.5 1.5 0 0 1 13.5 8.5v5A1.5 1.5 0 0 1 12 15H4a1.5 1.5 0 0 1-1.5-1.5v-5A1.5 1.5 0 0 1 4 7zm1.5 0h4V5a2 2 0 1 0-4 0z"/></svg>Private repository</li>
+            </ul>
+            <p class="lede">A private portal where a company's founders run the business together: approvals and votes, meetings and minutes, action items, staff, and the compliance calendar.</p>
+            <ul class="points">
+              <li>Reads each business's finances straight from ERPNext.</li>
+              <li>Holds every purchase order for approval before ERPNext submits it.</li>
+              <li>Prints invoices, quotations and the balance sheet in one house style.</li>
+              <li>Requires two-step verification for every account and keeps records append-only.</li>
+            </ul>
+            <ul class="tags" aria-label="Built with">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Tailwind CSS</li>
+              <li>Fastify</li>
+              <li>Prisma</li>
+              <li>PostgreSQL</li>
+              <li>Redis</li>
+              <li>BullMQ</li>
+              <li>ERPNext</li>
+            </ul>
+          </div>
+
+          <figure class="project-media">
+            <div class="frame frame--plain">
+              <p class="frame-label">What's inside</p>
+              <ul class="modules">
+                <li>Approvals and votes</li>
+                <li>Meetings and minutes</li>
+                <li>Action items</li>
+                <li>Ideas</li>
+                <li>Documents</li>
+                <li class="is-linked">Finances from ERPNext</li>
+                <li>Compliance calendar</li>
+                <li>Goals and risks</li>
+                <li>Staff</li>
+                <li class="is-linked">Purchasing</li>
+                <li>Sales pipeline</li>
+                <li>Branded invoices</li>
+              </ul>
+              <p class="frame-label">How a purchase order moves</p>
+              <ol class="flow">
+                <li>Someone raises a purchase order</li>
+                <li>The founders approve it in the portal</li>
+                <li>ERPNext submits it</li>
+              </ol>
+            </div>
+            <figcaption>
+              <p>No screenshots: it's built for a real company.</p>
+            </figcaption>
+          </figure>
+        </article>
+
+        <div class="homelab" id="homelab">
+          <header class="homelab-head">
+            <h3>Homelab</h3>
+            <p>Where I learn the infrastructure side: servers, containers and networks.</p>
+          </header>
+          <div class="homelab-grid">
+            <article class="tile">
+              <h4>Media server</h4>
+              <p>A full Docker stack built around Jellyfin, with Nginx Proxy Manager in front, and WireGuard and Cloudflare Tunnel for getting in from outside.</p>
+              <ul class="tags" aria-label="Built with">
+                <li>Docker</li>
+                <li>Jellyfin</li>
+                <li>Overseerr</li>
+                <li>Nginx Proxy Manager</li>
+                <li>WireGuard</li>
+                <li>Cloudflare Tunnel</li>
+              </ul>
+            </article>
+            <article class="tile">
+              <h4>Virtual lab</h4>
+              <p>A Proxmox lab for spinning up machines and trying out DNS and networking setups before they go anywhere near the real thing.</p>
+              <ul class="tags" aria-label="Built with">
+                <li>Proxmox</li>
+                <li>Linux</li>
+                <li>DNS</li>
+                <li>Networking</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="about-title">About</h2>
+          <p>An IT enthusiast and self-host learner, building real projects to see how the pieces fit.</p>
+        </header>
+
+        <div class="bento">
+          <figure class="tile tile--photo">
+            <img src="assets/images/palms-640.webp" width="640" height="640" loading="lazy" alt="Mohamed Nabeel on a sandy path between palm trees">
+          </figure>
+
+          <div class="tile tile--bio">
+            <p>I learn by building. Each project is a way to see how technology connects, from the code on the screen down to the servers, networks and automation underneath.</p>
+            <p>I'm working toward building my own platforms and understanding the whole stack. I want to master development, infrastructure and cybersecurity, and use them to make systems that actually help people.</p>
+          </div>
+
+          <blockquote class="tile tile--quote">
+            <p>Every setup, every script, and every error teaches me something new.</p>
+          </blockquote>
+
+          <div class="tile tile--learning">
+            <h3>Learning now</h3>
+            <ul class="tags">
+              <li>Kubernetes</li>
+              <li>Laravel</li>
+              <li>MySQL</li>
+              <li>Networking</li>
+              <li>Cybersecurity</li>
+            </ul>
+          </div>
+
+          <div class="tile tile--toolkit" id="toolkit">
+            <h3>What I work with</h3>
+            <dl class="toolkit">
+              <div>
+                <dt>Build</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>React</li>
+                    <li>Tailwind CSS</li>
+                    <li>Node.js</li>
+                    <li>Fastify</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Data</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>PostgreSQL</li>
+                    <li>Redis</li>
+                    <li>Drizzle</li>
+                    <li>Prisma</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Run</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>Linux</li>
+                    <li>Docker</li>
+                    <li>Caddy</li>
+                    <li>Nginx Proxy Manager</li>
+                    <li>Proxmox</li>
+                    <li>WireGuard</li>
+                    <li>Cloudflare Tunnel</li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Ship</dt>
+                <dd>
+                  <ul class="tags">
+                    <li>Git</li>
+                    <li>GitHub Actions</li>
+                    <li>Vitest</li>
+                    <li>Playwright</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-panel">
+          <h2 id="contact-title">Get in touch</h2>
+          <p class="contact-lede">Questions, ideas, or just saying hello: send me an email.</p>
+          <p class="contact-email"><a href="mailto:mohamedn4beel@gmail.com">mohamedn4beel<wbr>@gmail.com</a></p>
+          <div class="contact-actions">
+            <button class="button button--signal" type="button" data-copy="mohamedn4beel@gmail.com" hidden>Copy email</button>
+            <span class="visually-hidden" role="status" data-copy-status></span>
+            <ul class="contact-links">
+              <li><a href="https://github.com/N4BBE" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://instagram.com/n4b.be" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://facebook.com/mohamed.nabeel.779556" target="_blank" rel="noopener">Facebook</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> Mohamed Nabeel</p>
+    </div>
+  </footer>
 </body>
-  
 </html>
